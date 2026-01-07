@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "ech.docker.companion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "server": [
+    "DedicatedServerMixin",
+    "DedicatedServerPropertiesMixin",
+    "PlayerListMixin"
+  ],
+  "client": [
+  ],
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
